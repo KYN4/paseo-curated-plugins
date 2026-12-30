@@ -60,4 +60,5 @@ Pin notes and links to a conversation, shown as pills above the composer.
 ## License
 
 MIT
+
 docs page check 30 Dec
